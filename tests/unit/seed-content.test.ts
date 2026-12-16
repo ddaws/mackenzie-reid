@@ -10,7 +10,8 @@ const SLUGS = ['hollow-band', 'drift-pendant', 'arc-hoops', 'raw-edge-cuff', 'sc
 
 const SHA: Record<string, string> = {
   'public/images/hero.jpg': '424a4f058db5b894c0c94386d5a9a3ead6b281486ea6902e4fd1927c44e22820',
-  'public/images/about-portrait.jpg': 'eb266bda9658567b4dd49de78747bb8c84e1310c77ea97a17a5a8e19ce5ca33e',
+  // about-portrait.jpg is intentionally excluded: it's no longer the canvas
+  // placeholder, it's a real cropped photo of Mackenzie.
   'public/images/pieces/hollow-band.jpg': 'd8e3270f929d7426d424d24bbed878e00b00b47c7e3cd978b9246a06c7ea4601',
   'public/images/pieces/drift-pendant.jpg': '2b6bcfdf25854063806c74c4a4c01272a68cfd13f249e556e8110ad9ef6dc07d',
   'public/images/pieces/arc-hoops.jpg': '0ef32fe83e92258aaccf3d68625204ae2509d61afc7fbd41bdb0a31cbf38ce40',

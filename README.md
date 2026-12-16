@@ -37,11 +37,10 @@ Pushing to `main` triggers the `.github/workflows/` GitHub Actions workflow, whi
 
 This repo's **Settings → Pages → Source** is already set to **GitHub Actions** (a one-time setup step a repo admin must do before the first deploy can succeed — already done here, so no further action is needed).
 
-## Photos are placeholders
+## Some photos are still placeholders
 
-Every photo in the site right now is a placeholder stock photo, not a real photo of Mackenzie or her work:
+`public/images/about-portrait.jpg` is now a real photo of Mackenzie, cropped to her face.
 
-- **`public/images/about-portrait.jpg`** is a stock photo of someone who is **not** Mackenzie. This must be replaced with a real photo of Mackenzie (or removed) before the site is shared publicly — showing a stranger's photo under her name is the most important fix needed before launch.
-- `public/images/hero.jpg` and every photo in `public/images/pieces/` are also stock/placeholder photos standing in for Mackenzie's actual work, and should be swapped for real photos of her pieces over time, though this is less urgent than the portrait.
+`public/images/hero.jpg` and every photo in `public/images/pieces/` are still stock/placeholder photos standing in for Mackenzie's actual work, and should be swapped for real photos of her pieces over time.
 
 See spec §11.2 for more detail on this risk.
