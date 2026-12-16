@@ -23,10 +23,11 @@ describe('commissions page', () => {
 
   it('price options', () => {
     expect(form.querySelectorAll('select option').map((o) => o.text)).toEqual([
-      'Under $100',
-      '$100–250',
-      '$250–500',
-      '$500 and up',
+      'Under $500',
+      '$500–1,000',
+      '$1,000–2,000',
+      '$2,000–5,000',
+      '$5,000 and up',
       'Not sure yet',
     ]);
   });

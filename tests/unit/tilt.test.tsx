@@ -35,7 +35,7 @@ describe('computeTilt', () => {
   it('at bottom-right corner', () => {
     expect(computeTilt({ left: 0, top: 0, width: 200, height: 100 }, 200, 100)).toEqual({
       x: '-2.5deg',
-      y: '2.5deg',
+      y: '7deg',
     });
   });
 });
@@ -63,7 +63,7 @@ describe('TiltRow', () => {
 
     fireEvent.mouseMove(link, { clientX: 150, clientY: 25 });
     expect(link.style.getPropertyValue('--tilt-x')).toBe('1.25deg');
-    expect(link.style.getPropertyValue('--tilt-y')).toBe('1.25deg');
+    expect(link.style.getPropertyValue('--tilt-y')).toBe('3.5deg');
 
     fireEvent.mouseLeave(link);
     expect(link.style.getPropertyValue('--tilt-x')).toBe('0deg');

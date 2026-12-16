@@ -31,7 +31,7 @@ export default async function PiecePage({
 
   return (
     <main>
-      <div className="mx-auto max-w-[780px] px-12 pt-4">
+      <div className="mx-auto max-w-[1100px] px-6 pt-4 md:px-12">
         <Link href={ROUTES.gallery} className="text-[13px] text-ink-soft">
           ← Back to the gallery
         </Link>
@@ -42,28 +42,33 @@ export default async function PiecePage({
         <h1 className="mt-[10px] font-serif text-[38px] font-medium">{piece.name}</h1>
       </header>
 
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={withBasePath(piece.image)}
-        alt={piece.imageAlt}
-        className="mx-auto my-10 aspect-[4/5] max-w-[620px] rounded-[4px] object-cover px-12"
-      />
-
-      <div
-        data-story
-        className="mx-auto max-w-[620px] px-12 pb-[60px] text-base leading-[1.8] text-ink-soft [&_p]:mb-[22px] [&_p:last-child]:mb-0"
-        dangerouslySetInnerHTML={{ __html: piece.bodyHtml }}
-      />
-
-      <div className="mx-auto flex max-w-[620px] gap-12 border-t border-rule px-12 pt-8 pb-[100px]">
-        <div>
-          <div className="mb-[6px] text-xs uppercase tracking-[0.06em] text-accent">Material</div>
-          <div className="text-[15px] text-ink">{piece.material}</div>
+      <div className="mx-auto flex max-w-[980px] flex-col gap-10 px-12 pt-10 pb-[100px] md:flex-row md:items-start md:gap-16">
+        <div className="md:w-[42%] md:shrink-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={withBasePath(piece.image)}
+            alt={piece.imageAlt}
+            className="aspect-[4/5] w-full rounded-[4px] object-cover"
+          />
+          <div className="mt-8 flex gap-12 border-t border-rule pt-6">
+            <div>
+              <div className="mb-[6px] text-xs uppercase tracking-[0.06em] text-accent">
+                Material
+              </div>
+              <div className="text-[15px] text-ink">{piece.material}</div>
+            </div>
+            <div>
+              <div className="mb-[6px] text-xs uppercase tracking-[0.06em] text-accent">Made</div>
+              <div className="text-[15px] text-ink">{piece.made}</div>
+            </div>
+          </div>
         </div>
-        <div>
-          <div className="mb-[6px] text-xs uppercase tracking-[0.06em] text-accent">Made</div>
-          <div className="text-[15px] text-ink">{piece.made}</div>
-        </div>
+
+        <div
+          data-story
+          className="text-base leading-[1.8] text-ink-soft [&_p]:mb-[22px] [&_p:last-child]:mb-0 md:flex-1 md:pt-2"
+          dangerouslySetInnerHTML={{ __html: piece.bodyHtml }}
+        />
       </div>
 
       <div className="bg-band px-12 py-20 text-center">

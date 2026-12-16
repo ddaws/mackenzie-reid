@@ -1,6 +1,13 @@
 import InertForm from '@/components/InertForm';
 
-const BUDGET_OPTIONS = ['Under $100', '$100–250', '$250–500', '$500 and up', 'Not sure yet'];
+const BUDGET_OPTIONS = [
+  'Under $500',
+  '$500–1,000',
+  '$1,000–2,000',
+  '$2,000–5,000',
+  '$5,000 and up',
+  'Not sure yet',
+];
 
 export default function CommissionForm() {
   return (

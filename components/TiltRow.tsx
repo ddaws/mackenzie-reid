@@ -23,7 +23,7 @@ export function computeTilt(
   const relX = (clientX - rect.left) / rect.width - 0.5;
   const relY = (clientY - rect.top) / rect.height - 0.5;
   const rotateX = relY * -5;
-  const rotateY = relX * 5;
+  const rotateY = relX * 14;
   return { x: formatDeg(rotateX), y: formatDeg(rotateY) };
 }
 
