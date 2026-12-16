@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf3e8;
+  --color-ink: #4a3b2e;
+  --color-ink-soft: #6b5a48;
+  --color-accent: #7a4a2e;
+  --color-band: #f3e6d2;
+  --color-line: #d9c7a6;
+  --color-rule: #e6d4b5;
+  --color-muted: #9a8b73;
+  --color-gold: #f0dab8;
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+  --font-script: var(--font-caveat);
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-ink-soft);
+}
