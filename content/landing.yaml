@@ -1,0 +1,6 @@
+# Pieces teased on the front page (/), top to bottom.
+# Each line is a piece's slug (its filename in content/pieces/ without .md).
+pieces:
+  - hollow-band
+  - drift-pendant
+  - arc-hoops
