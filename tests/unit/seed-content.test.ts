@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { it, expect } from 'vitest';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import matter from 'gray-matter';

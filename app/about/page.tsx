@@ -27,6 +27,7 @@ export default function AboutPage() {
   return (
     <main>
       <header className="mx-auto max-w-[640px] px-12 pt-[60px] text-center">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={withBasePath('/images/about-portrait.jpg')}
           alt="Mackenzie, portrait"
